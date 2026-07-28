@@ -1,0 +1,7 @@
+# Blocklists used in this project
+
+# Ad/tracker blocklist (default)
+https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts
+
+# Threat intelligence - malware distribution domains
+https://urlhaus.abuse.ch/downloads/hostfile/
